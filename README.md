@@ -6,17 +6,23 @@ How accurately can a processor distinguish two possible detunings **at the time 
 
 Let $`L`$ bound the rate of drift, $`\ell`$ be the delay between the last observation and the correction, and $`\delta`$ be the gap between the two endpoint detunings.
 
-- **A delay sets a resolution floor.** If $`\delta\leq 2L\ell`$, admissible trajectories can coincide throughout the observation window. The worst-case success probability is $`1/2`$, regardless of the controller or the length of the window.
-- **One Ramsey shot attains the bound above the floor.** For a maximum observation time $`T`$ and $`L>0`$, use the most recent $`\tau=\min\{T,(\delta-2L\ell)_+/(2L)\}`$ of the accessible past. Define $`A=(\delta-2L\ell)_+\tau-L\tau^2`$. When $`\delta\tau\leq\pi`$, the exact single-probe minimax success is
-  ```math
-  P_\star=\frac{1+\sin(A/2)}{2}.
-  ```
-  For $`L=0`$, use $`\tau=T`$ and $`A=\delta T`$. See the [Ramsey construction and converse](science/minimax.md).
-- **Probe grouping changes the resolution.** At zero delay, $`n`$ simultaneous probes split into initially separate groups that operate independently during interrogation of size at most $`k`$ achieve and require a gap of order
-  ```math
-  \max\!\left\{\sqrt{L}(nk)^{-1/4},\frac{1}{T\sqrt{nk}}\right\}
-  ```
-  for constant error below $`1/3`$. Independent GHZ blocks and majority readout attain the order. In the drift-limited regime the gap scales as $`n^{-1/4}`$ for separate probes and $`n^{-1/2}`$ for one fully entangled block. See [the group-size tradeoff](science/probe-groups.md).
+**A delay sets a resolution floor.** If $`\delta\leq 2L\ell`$, admissible trajectories can coincide throughout the observation window. The worst-case success probability is $`1/2`$, regardless of the controller or the length of the window.
+
+**One Ramsey shot attains the bound above the floor.** For a maximum observation time $`T`$ and $`L>0`$, use the most recent $`\tau=\min\{T,(\delta-2L\ell)_+/(2L)\}`$ of the accessible past. Define $`A=(\delta-2L\ell)_+\tau-L\tau^2`$. When $`\delta\tau\leq\pi`$, the exact single-probe minimax success is
+
+```math
+P_\star=\frac{1+\sin(A/2)}{2}.
+```
+
+For $`L=0`$, use $`\tau=T`$ and $`A=\delta T`$. See the [Ramsey construction and converse](science/minimax.md).
+
+**Probe grouping changes the resolution.** At zero delay, $`n`$ simultaneous probes split into initially separate groups of size at most $`k`$ achieve and require the following gap order when the groups operate independently during interrogation.
+
+```math
+\max\!\left\{\sqrt{L}(nk)^{-1/4},\frac{1}{T\sqrt{nk}}\right\}
+```
+
+at constant error below $`1/3`$. Independent GHZ blocks and majority readout attain the order. In the drift-limited regime the gap scales as $`n^{-1/4}`$ for separate probes and $`n^{-1/2}`$ for one fully entangled block. See [the group-size tradeoff](science/probe-groups.md).
 
 ## Run the protocol
 
