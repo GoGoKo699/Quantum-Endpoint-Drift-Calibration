@@ -103,7 +103,7 @@ Brownian increments on disjoint shots are independent. Assume independent detect
 ```math
 P_{\rm maj}\geq
 \Pr\!\left\{
-  \operatorname{Bin}\left(n,\frac{1+\mu}{2}\right)\geq\frac{n+1}{2}
+  \mathrm{Bin}\left(n,\frac{1+\mu}{2}\right)\geq\frac{n+1}{2}
 \right\}.
 ```
 
