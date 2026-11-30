@@ -1,0 +1,20 @@
+# Quantum Endpoint Drift Calibration
+
+> A worst-case theorem and Ramsey circuit for distinguishing two candidate detunings at a future correction time from a bounded past observation window.
+
+## Scientific results
+
+- [Overview](science/README.md): result map and scope.
+- [Model](science/model.md): endpoint hypotheses, Lipschitz drift, observation delay, native detuning and control assumptions.
+- [One-probe minimax](science/minimax.md): indistinguishability floor, least-favorable histories, controlled-unitary converse and matching Ramsey measurement.
+- [Probe groups](science/probe-groups.md): exact resource model for independent groups, finite-horizon resolution order and GHZ circuit.
+- [Clocked and noisy readout](science/nonideal-readout.md): separately scoped results for timing, readout and Markovian phase noise.
+
+## Learning and verification
+
+- [Learning map](learning/README.md): 30 reader-independent milestones.
+- [Educational anchor](learning/anchor.md): waveform-sensing source and translation to endpoint discrimination.
+- [Verification](verification/README.md): run the finite checks and see what they cover.
+- [Related work](references/README.md): source comparisons and bibliography.
+
+The main exact law assumes one ideal active probe and the stated phase range. The fixed-group result assumes simultaneous probes with a shared deterministic detuning and no initially shared entanglement between groups. Use the corresponding science page for the scope of each physical-noise result.
