@@ -1,6 +1,6 @@
 # Learning map
 
-The first ten milestones establish the timing model, Ramsey readout, and the meaning of a worst-case guarantee. The remaining twenty follow the exact one-probe result into parallel interrogation and then ask how timing and noise change what a circuit can achieve. Start with the [Ramsey phase and control bridge](anchor.md) for the connection to time-varying field measurements.
+The first ten milestones establish the timing model, Ramsey readout, and the meaning of a worst-case guarantee. The remaining twenty follow the exact one-probe result into parallel interrogation and then ask how timing, phase wrapping and noise change what a circuit can achieve. Start with the [Ramsey phase and control bridge](anchor.md) for the connection to time-varying field measurements.
 
 ## Background and preliminaries
 
@@ -158,9 +158,9 @@ Locate pulse and readout overhead in the timing budget. Distinguish operations t
 
 ### 26. What if a long shot wraps the phase?
 
-Place the two possible phase intervals on the circle. Explain how their closest separation, or their overlap, controls the worst-case information in a fixed-window Ramsey readout.
+Place the two possible phase intervals on the circle. Compare their closest separation in a fixed window with several short shots in the recent past. Derive the uniform vote bias from the two Lipschitz envelopes.
 
-**Builds on** 4, 6, 16, 25 · [Physical readout](../science/nonideal-readout.md)
+**Builds on** 4, 6, 16, 25 · [Physical readout](../science/nonideal-readout.md) · [Short-shot construction](../science/phase-wrap.md#repeated-measurements-in-the-recent-window)
 
 ### 27. How do dephasing and report errors affect the readout?
 
@@ -174,14 +174,14 @@ Relate same-port white phase diffusion to a Gaussian observation of the longitud
 
 **Builds on** 7–9, 12–14, 27 · [Physical readout](../science/nonideal-readout.md)
 
-### 29. When can repeated short exposures be preferable?
+### 29. What limits the accuracy of repeated short exposures?
 
-Compare the lost contrast of a long noisy shot with the usable bias from several shorter measurements. Identify the regime in which the dephasing rate is at least the detuning gap, the shots and resets fit the clock, and the readout contrast stays bounded away from zero.
+Compare the exponential vote bound in the ideal time budget with the interpolation converse for every allowed controller. Identify how its hard ramp caps the response derivatives. Then check how dephasing, clocked resets and finite readout contrast enter the separate noisy-shot analysis.
 
-**Builds on** 15, 25, 27–28 · [Physical readout](../science/nonideal-readout.md)
+**Builds on** 14–15, 25–28 · [Ideal error exponent](../science/phase-wrap.md#interpolate-the-two-decision-bands) · [Physical readout](../science/nonideal-readout.md)
 
 ### 30. Which guarantee applies to a proposed calibration?
 
-Given the available window, latency, drift bound, probe grouping, and readout model, identify the applicable guarantee. Distinguish the exact ideal one-probe optimum, the ideal group-size scaling, and the performance statements under specified noise.
+Given the available window, latency, drift bound, probe grouping, and readout model, identify the applicable guarantee. Identify the exact short-window optimum, the long-window error exponent, the ideal group-size scaling and the bounds under specified noise. Say which time and reset costs enter the guarantee you choose.
 
-**Builds on** 17–18, 23–29 · [Model](../science/model.md) · [One-probe proof](../science/minimax.md) · [Probe groups](../science/probe-groups.md) · [Physical readout](../science/nonideal-readout.md)
+**Builds on** 17–18, 23–29 · [Model](../science/model.md) · [One-probe proof](../science/minimax.md) · [Ideal error exponent](../science/phase-wrap.md) · [Probe groups](../science/probe-groups.md) · [Physical readout](../science/nonideal-readout.md)

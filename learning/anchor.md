@@ -16,4 +16,6 @@ In the anchor’s rotating-frame Hamiltonian the coefficient of $`Z`$ is $`\gamm
 
 The anchor reconstructs a time profile by measuring several chosen temporal coefficients. The calibration task starts with a known pair of possible endpoint detunings and a bound on how far either can drift into the past. One selected phase integral then suffices in the stated regime. To see why its duration is optimal, construct the two admissible histories that approach one another as fast as the drift bound permits. The integral of their gap bounds distinguishability for every one-probe controller. The Ramsey readout reaches this bound when the entire admissible phase arc retains the required quadrature separation. [Proof](../science/minimax.md).
 
+When the accessible phase arc wraps, split the recent time into shorter intervals with a uniform sign and phase bias. Each separate phase integral has the same physical meaning as in the anchor. Their majority estimates one endpoint label, and an interpolation bound on the continuous response of an arbitrary controller limits the best possible error order. [Long-window theorem](../science/phase-wrap.md).
+
 Return to the [30-milestone learning map](README.md).
