@@ -59,3 +59,5 @@ For $`\tau>0`$, the chosen interval ensures $`a\ge 0`$. The phase condition give
 ## Observation length and latency
 
 If $`0\lt T\lt\Delta/(2L)`$, the whole accessible interval contributes and $`A=\Delta T-LT^2`$. If $`T\ge\Delta/(2L)`$, the separation saturates at $`A=\Delta^2/(4L)`$. Older history then gives no extra worst-case information under the phase condition. In particular, $`\delta\le 2L\ell`$ allows opposite endpoints with identical accessible histories. At $`L=0`$ there is no latency penalty, and the theorem reduces to discrimination of two constant detunings using the full window. The matching converse and Ramsey value above cover $`\delta\tau\le\pi`$.
+
+For the single-probe error order beyond this phase condition at a positive fraction of the drift delay, see [the repeated-Ramsey theorem](phase-wrap.md).
